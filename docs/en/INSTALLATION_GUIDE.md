@@ -21,7 +21,7 @@ This guide provides complete instructions to install, configure, and operate DAC
 ## 💻 2. Windows PC Streaming (Transmitter)
 
 ### Option A: Portable Single-File Executable (Recommended for Any PC)
-1. Run **`dist/DAC_Hub_Transmitter_Portable.exe`** (or from the project root).
+1. Run **`dist/DAC_Hub_Transmitter_Portable.exe`**.
 2. The transmitter will **automatically scan your local network**, find the DAC receiver, and start streaming all Windows system audio immediately.
 
 ### Option B: Run via Python (Developers)

@@ -3,7 +3,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Audio-Lossless%20PCM%2044.1kHz%2016--bit-00E5FF?style=for-the-badge&logo=soundcharts" alt="Lossless Audio" />
-  <img src="https://img.shields.io/badge/Latency-Ultra--Low%20(~15ms)-success?style=for-the-badge" alt="Ultra Low Latency" />
   <img src="https://img.shields.io/badge/Platform-Android%208.1%20%7C%20Windows%2010%2F11-blue?style=for-the-badge&logo=windows" alt="Platforms" />
   <img src="https://img.shields.io/badge/Hardware-Snapdragon%20425%20DAC%20(tiare)-orange?style=for-the-badge&logo=qualcomm" alt="Snapdragon Hardware" />
   <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License" />
@@ -23,14 +22,14 @@
 
 O **DAC Hub Pro** é uma solução completa de engenharia reversa e desenvolvimento de software criada para revitalizar o smartphone **Xiaomi Redmi Go (`tiare`)**, convertendo-o em um **Receptor DAC Analógico Hi-Fi de Alta Fidelidade** dedicado para alimentar caixas de som amplificadas, soundbars e sistemas de som vintage via saída P2 (3.5mm), Wi-Fi e Bluetooth.
 
-Ao eliminar todo o bloatware de fábrica e rotear o áudio diretamente pela API de baixo nível do **Qualcomm Snapdragon 425**, o sistema atinge transmissão de áudio sem perdas (lossless) com latência imperceptível e consumo ultra-baixo de recursos.
+Ao eliminar todo o bloatware de fábrica e rotear o áudio diretamente pela API de baixo nível do **Qualcomm Snapdragon 425**, o sistema atinge transmissão de áudio sem perdas (lossless) com baixa latência e baixo consumo de recursos.
 
 ---
 
 ### ✨ Destaques & Recursos Principais
 
 - 🎵 **Áudio Lossless sem Compressão:** Transmissão PCM raw a 44.1 kHz / 16-bit estéreo (1411 kbps) diretamente para o DAC do Snapdragon.
-- ⚡ **Latência Ultra-Baixa (~15ms):** Sincronização perfeita para filmes, vídeos no YouTube e jogos.
+- ⚡ **Baixa latência:** caminho de áudio direto (PCM bruto via TCP, sem codificação), pensado para filmes, vídeos e jogos.
 - 🔄 **Auto-Reconexão Contínua & Zero-Pop:** Se o computador transmissor suspender ou o Wi-Fi oscilar, o receptor limpa o buffer suavemente sem estalos na caixa de som e reconecta sozinho.
 - 📊 **Telemetria ao Vivo & VU Meter Dinâmico:** Monitoramento na tela do celular e no Painel Web exibindo o IP do transmissor ativo, bitrate e barra de nível de som em tempo real.
 - 📦 **Transmissor Windows 100% Portátil:** Executável único (`.exe`) sem instaladores, que descobre o receptor na rede sozinho.
@@ -75,7 +74,7 @@ Ao eliminar todo o bloatware de fábrica e rotear o áudio diretamente pela API 
    👉 **`DAC-HiFi-Audio`** (ou *Redmi Go*).
 3. Toque para parear. Assim que conectado, todo o som do seu celular pessoal sairá diretamente nas caixas de som!
 
-> 💡 **Wi-Fi vs Bluetooth:** Recomendamos o **Transmissor Wi-Fi** para PCs (áudio 100% puro PCM sem compressão e sem limite de distância) e o **Bluetooth** para pareamento rápido de smartphones e visitas.
+> 💡 **Wi-Fi vs Bluetooth:** Recomendamos o **Transmissor Wi-Fi** para PCs (áudio PCM sem compressão, com alcance da rede Wi-Fi) e o **Bluetooth** para pareamento rápido de smartphones e visitas.
 
 ---
 
@@ -90,14 +89,14 @@ Ao eliminar todo o bloatware de fábrica e rotear o áudio diretamente pela API 
 
 **DAC Hub Pro** is an open-source hardware re-purposing and audio streaming ecosystem designed to convert a **Xiaomi Redmi Go (`tiare`)** into a **Dedicated High-Fidelity DAC Audio Receiver** to drive active monitors, studio speakers, soundbars, or vintage amplifiers through its analog 3.5mm (P2) jack over Wi-Fi and Bluetooth.
 
-By completely stripping Android OEM bloatware and streaming raw PCM audio directly to the **Qualcomm Snapdragon 425 SoC Audio DSP**, this project achieves zero-compression lossless reproduction with imperceptible latency and minimal power consumption.
+By completely stripping Android OEM bloatware and streaming raw PCM audio directly to the **Qualcomm Snapdragon 425 SoC Audio DSP**, this project achieves zero-compression lossless reproduction with low latency and low resource usage.
 
 ---
 
 ### ✨ Key Features
 
 - 🎵 **Uncompressed Lossless Audio:** 44.1 kHz / 16-bit Stereo PCM bitstream (1411 kbps) streamed directly to the Qualcomm hardware DAC.
-- ⚡ **Ultra-Low Latency (~15ms):** Real-time synchronization suitable for watching movies, YouTube, and gaming.
+- ⚡ **Low latency:** a direct audio path (raw PCM over TCP, no encoding), meant for movies, videos and gaming.
 - 🔄 **Continuous Auto-Reconnect & Zero-Pop Filtering:** Graceful buffer decay and zero-crossing mute on disconnect prevents popping sounds on speaker cones, resuming playback instantly upon network return.
 - 📊 **Real-Time Telemetry & Dynamic VU Meter:** Live on-screen UI and Web Dashboard showing active client IP, sample rate, bit depth, and responsive audio visualizer bars.
 - 📦 **Standalone Windows Client:** Zero-install single-file portable `.exe` with automatic LAN subnet discovery.
@@ -142,7 +141,7 @@ By completely stripping Android OEM bloatware and streaming raw PCM audio direct
    👉 **`DAC-HiFi-Audio`** (or *Redmi Go*).
 3. Pair the device. Audio played on your mobile device will now route directly through the wired 3.5mm speaker output!
 
-> 💡 **Wi-Fi vs Bluetooth:** We recommend **Wi-Fi Streaming** for PCs (uncompressed 1411 kbps lossless PCM with unlimited range) and **Bluetooth** for quick pairing of guest smartphones.
+> 💡 **Wi-Fi vs Bluetooth:** We recommend **Wi-Fi Streaming** for PCs (uncompressed 1411 kbps PCM, within Wi-Fi range) and **Bluetooth** for quick pairing of guest smartphones.
 
 ---
 
@@ -159,8 +158,7 @@ DAC/
 │   └── build_exe.ps1              # Single-file portable EXE compiler
 ├── scripts/                       # Automation and helper scripts
 │   ├── build_apk.ps1              # Lightweight APK build toolchain
-│   ├── debloat.sh                 # Android extreme debloat script (230MB+ RAM free)
-│   └── iniciar_transmissor_pc.bat # Quick launcher batch file
+│   └── debloat.sh                 # Android debloat script
 ├── docs/                          # In-depth technical documentation
 │   ├── pt-br/                     # 🇧🇷 Documentação em Português
 │   │   ├── ARQUITETURA.md
@@ -171,7 +169,7 @@ DAC/
 │       ├── INSTALLATION_GUIDE.md
 │       └── ROM_AND_BLUETOOTH_MANUAL.md
 ├── dist/                          # Pre-compiled ready-to-use binaries
-│   ├── DAC_Hub_Pro.apk            # Signed production APK
+│   ├── DAC_Hub_Pro.apk            # Android APK (debug-signed)
 │   ├── DAC_Hub_Transmitter_Portable.exe # Standalone portable Windows binary
 │   └── LEIA-ME.txt
 └── README.md                      # Bilingual Project Documentation

@@ -21,7 +21,7 @@ Este guia fornece instruções para instalar, configurar e operar a Central DAC 
 ## 💻 2. Transmissão de Áudio pelo Computador (Windows)
 
 ### Opção A: Executável Portátil (Recomendado para Qualquer PC)
-1. Baixe ou copie o arquivo `DAC_Hub_Transmitter_Portable.exe` (localizado na pasta `dist/` ou na raiz).
+1. Baixe ou copie o arquivo `DAC_Hub_Transmitter_Portable.exe` (localizado na pasta `dist/`).
 2. Dê dois cliques para executar.
 3. O transmissor **descobre o IP do seu celular na rede automaticamente** e inicia a transmissão de todo o som do Windows em tempo real.
 
